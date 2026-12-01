@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T01:23:16+00:00",
- "date": "2026-11-27",
+ "generated": "2026-12-01T01:35:07+00:00",
+ "date": "2026-11-30",
  "config": {
   "start": "2026-10-20",
   "capital": 1000000,
@@ -20,12 +20,30 @@
   "start": "2026-10-20",
   "capital": 1000000,
   "equity": 1060989,
-  "equityWithOpen": 1060989,
-  "returnPct": 0.06099,
+  "equityWithOpen": 1060982,
+  "returnPct": 0.06098,
   "trades": 3,
   "winRate": 1.0,
   "maxDrawdown": -0.00705,
-  "open": [],
+  "open": [
+   {
+    "pair": "USD/JPY",
+    "dir": "買進",
+    "openDate": "2026-11-30",
+    "entry": 159.672,
+    "stop": 158.962,
+    "target": 160.735,
+    "last": 159.672,
+    "units": 72482,
+    "breakeven": false,
+    "unrealized": -7,
+    "why": [
+     "上升趨勢（SMA20 在 SMA50 之上）",
+     "MACD 柱轉正（動能回升）",
+     "RSI 61 未過熱"
+    ]
+   }
+  ],
   "closed": [
    {
     "pair": "XAU/USD",
@@ -183,6 +201,10 @@
    [
     "2026-11-27",
     1060989
+   ],
+   [
+    "2026-11-30",
+    1060982
    ]
   ]
  },
@@ -190,12 +212,30 @@
   "start": "2024-09-30",
   "capital": 1000000,
   "equity": 1147188,
-  "equityWithOpen": 1147188,
-  "returnPct": 0.14719,
+  "equityWithOpen": 1147180,
+  "returnPct": 0.14718,
   "trades": 25,
   "winRate": 0.6,
   "maxDrawdown": -0.09726,
-  "open": [],
+  "open": [
+   {
+    "pair": "USD/JPY",
+    "dir": "買進",
+    "openDate": "2026-11-30",
+    "entry": 159.672,
+    "stop": 158.962,
+    "target": 160.735,
+    "last": 159.672,
+    "units": 78371,
+    "breakeven": false,
+    "unrealized": -8,
+    "why": [
+     "上升趨勢（SMA20 在 SMA50 之上）",
+     "MACD 柱轉正（動能回升）",
+     "RSI 61 未過熱"
+    ]
+   }
+  ],
   "closed": [
    {
     "pair": "XAU/USD",
@@ -2779,6 +2819,10 @@
    [
     "2026-11-27",
     1147188
+   ],
+   [
+    "2026-11-30",
+    1147180
    ]
   ]
  }
