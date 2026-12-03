@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T01:35:28+00:00",
- "date": "2026-12-01",
+ "generated": "2026-12-03T01:36:53+00:00",
+ "date": "2026-12-02",
  "config": {
   "start": "2026-10-20",
   "capital": 1000000,
@@ -19,32 +19,27 @@
  "live": {
   "start": "2026-10-20",
   "capital": 1000000,
-  "equity": 1060989,
-  "equityWithOpen": 1066892,
-  "returnPct": 0.06689,
-  "trades": 3,
+  "equity": 1077697,
+  "equityWithOpen": 1077697,
+  "returnPct": 0.0777,
+  "trades": 4,
   "winRate": 1.0,
   "maxDrawdown": -0.00705,
-  "open": [
+  "open": [],
+  "closed": [
    {
     "pair": "USD/JPY",
     "dir": "買進",
     "openDate": "2026-11-30",
     "entry": 159.672,
-    "stop": 159.672,
-    "target": 160.735,
-    "last": 160.067,
     "units": 72482,
-    "breakeven": true,
-    "unrealized": 5903,
-    "why": [
-     "上升趨勢（SMA20 在 SMA50 之上）",
-     "MACD 柱轉正（動能回升）",
-     "RSI 61 未過熱"
-    ]
-   }
-  ],
-  "closed": [
+    "closeDate": "2026-12-02",
+    "exit": 160.853,
+    "reason": "停利",
+    "r": 1.57,
+    "pnl": 16708,
+    "pct": 0.01575
+   },
    {
     "pair": "XAU/USD",
     "dir": "賣出",
@@ -209,38 +204,37 @@
    [
     "2026-12-01",
     1066892
+   ],
+   [
+    "2026-12-02",
+    1077697
    ]
   ]
  },
  "history": {
   "start": "2024-09-30",
   "capital": 1000000,
-  "equity": 1147188,
-  "equityWithOpen": 1153571,
-  "returnPct": 0.15357,
-  "trades": 25,
-  "winRate": 0.6,
+  "equity": 1165254,
+  "equityWithOpen": 1165254,
+  "returnPct": 0.16525,
+  "trades": 26,
+  "winRate": 0.615,
   "maxDrawdown": -0.09726,
-  "open": [
+  "open": [],
+  "closed": [
    {
     "pair": "USD/JPY",
     "dir": "買進",
     "openDate": "2026-11-30",
     "entry": 159.672,
-    "stop": 159.672,
-    "target": 160.735,
-    "last": 160.067,
     "units": 78371,
-    "breakeven": true,
-    "unrealized": 6383,
-    "why": [
-     "上升趨勢（SMA20 在 SMA50 之上）",
-     "MACD 柱轉正（動能回升）",
-     "RSI 61 未過熱"
-    ]
-   }
-  ],
-  "closed": [
+    "closeDate": "2026-12-02",
+    "exit": 160.853,
+    "reason": "停利",
+    "r": 1.57,
+    "pnl": 18065,
+    "pct": 0.01575
+   },
    {
     "pair": "XAU/USD",
     "dir": "賣出",
@@ -2831,6 +2825,10 @@
    [
     "2026-12-01",
     1153571
+   ],
+   [
+    "2026-12-02",
+    1165254
    ]
   ]
  }
