@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T01:21:21+00:00",
- "date": "2026-12-29",
+ "generated": "2026-12-31T01:21:28+00:00",
+ "date": "2026-12-30",
  "config": {
   "start": "2026-10-20",
   "capital": 1000000,
@@ -25,7 +25,25 @@
   "trades": 4,
   "winRate": 1.0,
   "maxDrawdown": -0.00705,
-  "open": [],
+  "open": [
+   {
+    "pair": "USD/JPY",
+    "dir": "買進",
+    "openDate": "2026-12-30",
+    "entry": 162.531,
+    "stop": 161.903,
+    "target": 163.473,
+    "last": 162.531,
+    "units": 84385,
+    "breakeven": false,
+    "unrealized": 0,
+    "why": [
+     "上升趨勢（SMA20 在 SMA50 之上）",
+     "MACD 柱轉正（動能回升）",
+     "RSI 67 未過熱"
+    ]
+   }
+  ],
   "closed": [
    {
     "pair": "USD/JPY",
@@ -280,6 +298,10 @@
    [
     "2026-12-29",
     1077697
+   ],
+   [
+    "2026-12-30",
+    1077697
    ]
   ]
  },
@@ -292,7 +314,25 @@
   "trades": 26,
   "winRate": 0.615,
   "maxDrawdown": -0.09726,
-  "open": [],
+  "open": [
+   {
+    "pair": "USD/JPY",
+    "dir": "買進",
+    "openDate": "2026-12-30",
+    "entry": 162.531,
+    "stop": 161.903,
+    "target": 163.473,
+    "last": 162.531,
+    "units": 91241,
+    "breakeven": false,
+    "unrealized": 0,
+    "why": [
+     "上升趨勢（SMA20 在 SMA50 之上）",
+     "MACD 柱轉正（動能回升）",
+     "RSI 67 未過熱"
+    ]
+   }
+  ],
   "closed": [
    {
     "pair": "USD/JPY",
@@ -2972,6 +3012,10 @@
    ],
    [
     "2026-12-29",
+    1165254
+   ],
+   [
+    "2026-12-30",
     1165254
    ]
   ]
