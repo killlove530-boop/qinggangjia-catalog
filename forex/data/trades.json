@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T01:21:27+00:00",
- "date": "2026-12-31",
+ "generated": "2027-01-02T01:21:02+00:00",
+ "date": "2027-01-01",
  "config": {
   "start": "2026-10-20",
   "capital": 1000000,
@@ -20,8 +20,8 @@
   "start": "2026-10-20",
   "capital": 1000000,
   "equity": 1077697,
-  "equityWithOpen": 1075830,
-  "returnPct": 0.07583,
+  "equityWithOpen": 1083616,
+  "returnPct": 0.08362,
   "trades": 4,
   "winRate": 1.0,
   "maxDrawdown": -0.00705,
@@ -31,12 +31,12 @@
     "dir": "買進",
     "openDate": "2026-12-30",
     "entry": 162.531,
-    "stop": 161.903,
+    "stop": 162.531,
     "target": 163.473,
-    "last": 162.422,
+    "last": 162.979,
     "units": 84385,
-    "breakeven": false,
-    "unrealized": -1866,
+    "breakeven": true,
+    "unrealized": 7687,
     "why": [
      "上升趨勢（SMA20 在 SMA50 之上）",
      "MACD 柱轉正（動能回升）",
@@ -50,10 +50,10 @@
     "entry": 3567.14,
     "stop": 3620.53,
     "target": 3487.06,
-    "last": 3567.14,
+    "last": 3575.89,
     "units": 6,
     "breakeven": false,
-    "unrealized": -1,
+    "unrealized": -1767,
     "why": [
      "下降趨勢（SMA20 在 SMA50 之下）",
      "MACD 柱轉負（動能轉弱）",
@@ -323,6 +323,10 @@
    [
     "2026-12-31",
     1075830
+   ],
+   [
+    "2027-01-01",
+    1083616
    ]
   ]
  },
@@ -330,8 +334,8 @@
   "start": "2024-09-30",
   "capital": 1000000,
   "equity": 1165254,
-  "equityWithOpen": 1163235,
-  "returnPct": 0.16324,
+  "equityWithOpen": 1171654,
+  "returnPct": 0.17165,
   "trades": 26,
   "winRate": 0.615,
   "maxDrawdown": -0.09726,
@@ -341,12 +345,12 @@
     "dir": "買進",
     "openDate": "2026-12-30",
     "entry": 162.531,
-    "stop": 161.903,
+    "stop": 162.531,
     "target": 163.473,
-    "last": 162.422,
+    "last": 162.979,
     "units": 91241,
-    "breakeven": false,
-    "unrealized": -2018,
+    "breakeven": true,
+    "unrealized": 8311,
     "why": [
      "上升趨勢（SMA20 在 SMA50 之上）",
      "MACD 柱轉正（動能回升）",
@@ -360,10 +364,10 @@
     "entry": 3567.14,
     "stop": 3620.53,
     "target": 3487.06,
-    "last": 3567.14,
+    "last": 3575.89,
     "units": 7,
     "breakeven": false,
-    "unrealized": -1,
+    "unrealized": -1911,
     "why": [
      "下降趨勢（SMA20 在 SMA50 之下）",
      "MACD 柱轉負（動能轉弱）",
@@ -3059,6 +3063,10 @@
    [
     "2026-12-31",
     1163235
+   ],
+   [
+    "2027-01-01",
+    1171654
    ]
   ]
  }
